@@ -13,6 +13,7 @@
 </p>
 
 <p align="center">
+  <a href="https://cardapio-online-wine.vercel.app"><img alt="Site na Vercel" src="https://img.shields.io/badge/site-Vercel-000000?style=flat-square&logo=vercel&logoColor=white"></a>
   <a href="LICENSE"><img alt="Licença MIT" src="https://img.shields.io/badge/licen%C3%A7a-MIT-16a34a?style=flat-square"></a>
   <img alt="HTML5" src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white">
   <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black">
@@ -99,7 +100,9 @@ npm run build
 
 ## 📦 Implantação
 
-O site é estático: gere o CSS com `npm run build`, versione o `styles/output.css` e publique a pasta em qualquer hospedagem estática — por exemplo, o **GitHub Pages** (*Settings → Pages → Deploy from a branch → `main` / root*). Antes de publicar, troque o número do WhatsApp em `script.js`.
+O site é publicado na **[Vercel](https://vercel.com/)** em [cardapio-online-wine.vercel.app](https://cardapio-online-wine.vercel.app): cada push na `main` gera um deploy de produção e cada pull request ganha um deploy de prévia.
+
+Como o site é estático, gere o CSS com `npm run build` e versione o `styles/output.css` antes do push. Antes de publicar para um cliente real, troque o número do WhatsApp em `script.js`.
 
 ## 🛠️ Construído com
 
@@ -108,6 +111,7 @@ O site é estático: gere o CSS com `npm run build`, versione o `styles/output.c
 * [Toastify JS](https://apvarun.github.io/toastify-js/) - Notificações
 * [Font Awesome 6](https://fontawesome.com/) - Ícones
 * [WhatsApp (wa.me)](https://faq.whatsapp.com/5913398998672934) - Envio do pedido
+* [Vercel](https://vercel.com/) - Hospedagem
 
 ## 🖇️ Colaborando
 

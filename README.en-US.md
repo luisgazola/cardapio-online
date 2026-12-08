@@ -13,6 +13,7 @@
 </p>
 
 <p align="center">
+  <a href="https://cardapio-online-wine.vercel.app"><img alt="Site on Vercel" src="https://img.shields.io/badge/site-Vercel-000000?style=flat-square&logo=vercel&logoColor=white"></a>
   <a href="LICENSE"><img alt="MIT License" src="https://img.shields.io/badge/license-MIT-16a34a?style=flat-square"></a>
   <img alt="HTML5" src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white">
   <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black">
@@ -99,7 +100,9 @@ npm run build
 
 ## 📦 Deployment
 
-The site is static: build the CSS with `npm run build`, commit `styles/output.css` and publish the folder to any static host — for example **GitHub Pages** (*Settings → Pages → Deploy from a branch → `main` / root*). Before publishing, replace the WhatsApp number in `script.js`.
+The site is published on **[Vercel](https://vercel.com/)** at [cardapio-online-wine.vercel.app](https://cardapio-online-wine.vercel.app): every push to `main` triggers a production deploy and every pull request gets a preview deploy.
+
+Since the site is static, build the CSS with `npm run build` and commit `styles/output.css` before pushing. Before publishing for a real customer, replace the WhatsApp number in `script.js`.
 
 ## 🛠️ Built with
 
@@ -108,6 +111,7 @@ The site is static: build the CSS with `npm run build`, commit `styles/output.cs
 * [Toastify JS](https://apvarun.github.io/toastify-js/) - Notifications
 * [Font Awesome 6](https://fontawesome.com/) - Icons
 * [WhatsApp (wa.me)](https://faq.whatsapp.com/5913398998672934) - Order delivery
+* [Vercel](https://vercel.com/) - Hosting
 
 ## 🖇️ Contributing
 
