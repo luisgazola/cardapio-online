@@ -1,15 +1,24 @@
 {
-  "name": "cardapio",
+  "name": "cardapio-online",
   "version": "1.0.0",
-  "main": "index.js",
   "scripts": {
-    "dev": "npx tailwindcss -i ./styles/style.css -o ./styles/output.css --watch"
+    "dev": "npx tailwindcss -i ./styles/style.css -o ./styles/output.css --watch",
+    "build": "npx tailwindcss -i ./styles/style.css -o ./styles/output.css --minify"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "description": "",
+  "keywords": [
+    "cardapio",
+    "hamburgueria",
+    "tailwindcss",
+    "whatsapp"
+  ],
+  "author": "Luís Fernando Gazola",
+  "license": "MIT",
+  "description": "Cardápio online responsivo de hamburgueria com carrinho e pedido pelo WhatsApp",
   "devDependencies": {
     "tailwindcss": "^3.4.14"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/luisgazola/cardapio-online.git"
   }
 }
