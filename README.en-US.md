@@ -95,14 +95,14 @@ For now, check the whole flow in the browser, since it involves the cart, addres
 Build the minified CSS to make sure every Tailwind class used in the HTML and JavaScript still compiles without errors:
 
 ```bash
-npm run build
+npm run build:css
 ```
 
 ## 📦 Deployment
 
 The site is published on **[Vercel](https://vercel.com/)** at [cardapio-online-wine.vercel.app](https://cardapio-online-wine.vercel.app): every push to `main` triggers a production deploy and every pull request gets a preview deploy.
 
-Since the site is static, build the CSS with `npm run build` and commit `styles/output.css` before pushing. Before publishing for a real customer, replace the WhatsApp number in `script.js`.
+Since the site is static, build the CSS with `npm run build:css` and commit `styles/output.css` before pushing. Before publishing for a real customer, replace the WhatsApp number in `script.js`.
 
 ## 🛠️ Built with
 

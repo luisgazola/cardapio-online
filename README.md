@@ -95,14 +95,14 @@ Por enquanto, valide o fluxo completo no navegador, porque ele envolve carrinho,
 Gere o CSS minificado para conferir que todas as classes do Tailwind usadas no HTML e no JavaScript continuam compilando sem erro:
 
 ```bash
-npm run build
+npm run build:css
 ```
 
 ## 📦 Implantação
 
 O site é publicado na **[Vercel](https://vercel.com/)** em [cardapio-online-wine.vercel.app](https://cardapio-online-wine.vercel.app): cada push na `main` gera um deploy de produção e cada pull request ganha um deploy de prévia.
 
-Como o site é estático, gere o CSS com `npm run build` e versione o `styles/output.css` antes do push. Antes de publicar para um cliente real, troque o número do WhatsApp em `script.js`.
+Como o site é estático, gere o CSS com `npm run build:css` e versione o `styles/output.css` antes do push. Antes de publicar para um cliente real, troque o número do WhatsApp em `script.js`.
 
 ## 🛠️ Construído com
 
